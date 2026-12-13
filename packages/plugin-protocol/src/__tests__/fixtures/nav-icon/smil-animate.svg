@@ -1,1 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#3b82f6"><animate attributeName="r" values="6;9;6" dur="1s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="rotate" dur="1s"/></circle></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" fill="#3b82f6"><animate attributeName="r" dur="1s" repeatCount="indefinite" values="6;9;6"/><animateTransform attributeName="transform" dur="1s" type="rotate"/></circle></svg>
